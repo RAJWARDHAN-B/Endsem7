@@ -239,7 +239,7 @@ Forward:  x --> linear + activation --> prediction --> loss
 Backward:      weight gradients <-- output gradient <-- loss derivative
 ```
 
-**Example:** Use input `x=2`, hidden output $h=\operatorname{ReLU}(wx)$, and prediction $\hat y=vh$. With `w=0.5`, `v=2`, and target `1`, the forward pass gives `h=1`, `ŷ=2`, and loss `0.5`. The output error is `2−1=1`. Thus $\partial\mathcal L/\partial v=1\cdot h=1$ and $\partial\mathcal L/\partial w=1\cdot v\cdot1\cdot x=4$, since ReLU's derivative is `1` on this positive input. Compute both gradients before updating. For `η=0.1`, the new values are `v=1.9` and `w=0.1`.
+**Example:** Use input `x=2`, hidden output $h=\mathrm{ReLU}(wx)$, and prediction $\hat y=vh$. With `w=0.5`, `v=2`, and target `1`, the forward pass gives `h=1`, `ŷ=2`, and loss `0.5`. The output error is `2−1=1`. Thus $\partial\mathcal L/\partial v=1\cdot h=1$ and $\partial\mathcal L/\partial w=1\cdot v\cdot1\cdot x=4$, since ReLU's derivative is `1` on this positive input. Compute both gradients before updating. For `η=0.1`, the new values are `v=1.9` and `w=0.1`.
 
 ## Q5
 
@@ -450,8 +450,8 @@ Both reduce variation and may shrink the vocabulary, but preserving inflection c
 
 **Topic modelling** discovers recurring themes from unlabelled documents. In **Latent Dirichlet Allocation**, a **document is a mixture of topics** and each **topic is a distribution over words**. The topic of each token is latent, meaning not directly observed.
 
-1. Pick a number of topics `K`. For each topic `k`, draw word probabilities $\phi_k\sim\operatorname{Dirichlet}(\beta)$.
-2. For each document `d`, draw topic proportions $\theta_d\sim\operatorname{Dirichlet}(\alpha)$.
+1. Pick a number of topics `K`. For each topic `k`, draw word probabilities $\phi_k\sim\mathrm{Dirichlet}(\beta)$.
+2. For each document `d`, draw topic proportions $\theta_d\sim\mathrm{Dirichlet}(\alpha)$.
 3. For each position `n`, draw a topic $z_{dn}$ using $\theta_d$, then draw word $w_{dn}$ using $\phi_{z_{dn}}$.
 4. In use, the words are observed; estimate the hidden distributions approximately, e.g., with variational inference or collapsed Gibbs sampling.
 

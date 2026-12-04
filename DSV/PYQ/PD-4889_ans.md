@@ -160,7 +160,7 @@ For digit recognition a CNN may learn edge features early, digit-stroke combinat
 4. **Earlier derivatives:** Compute $\delta^{(l)}=((W^{(l+1)})^\top\delta^{(l+1)})\odot(f^{(l)})'(z^{(l)})$. Here $\delta^{(l)}$ means $\partial\mathcal L/\partial z^{(l)}$ and $\odot$ means elementwise multiplication.
 5. **Parameter gradients:** They are $\delta^{(l)}(a^{(l-1)})^\top$ for the weights and $\delta^{(l)}$ for the biases. Subtract learning-rate-scaled gradients for a gradient-descent update, then repeat across examples or batches.
 
-**Example:** For $h=\operatorname{ReLU}(wx)$ and $\hat y=vh$, use `x=2`, `w=0.5`, `v=2`, `y=1`. Then `h=1`, `ŷ=2`, and loss `0.5`. The chain rule gives $\partial\mathcal L/\partial v=(2-1)\cdot1=1$ and $\partial\mathcal L/\partial w=(2-1)\cdot2\cdot1\cdot2=4$. From both old weights, a step at `η=0.1` produces `v=1.9`, `w=0.1`.
+**Example:** For $h=\mathrm{ReLU}(wx)$ and $\hat y=vh$, use `x=2`, `w=0.5`, `v=2`, `y=1`. Then `h=1`, `ŷ=2`, and loss `0.5`. The chain rule gives $\partial\mathcal L/\partial v=(2-1)\cdot1=1$ and $\partial\mathcal L/\partial w=(2-1)\cdot2\cdot1\cdot2=4$. From both old weights, a step at `η=0.1` produces `v=1.9`, `w=0.1`.
 
 ## Q4
 

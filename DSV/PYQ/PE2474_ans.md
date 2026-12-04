@@ -159,7 +159,7 @@ An artificial neuron forms preactivation $z=w^\top x+b$ and produces $a=f(z)$. A
 
 ### Q3(b) — Perceptron and its training [8 marks]
 
-A **perceptron** is a linear binary classifier that computes $z=w^\top x+b$ and outputs `1` when $z\ge0`, otherwise `0`. The decision boundary is the hyperplane $w^\top x+b=0$.
+A **perceptron** is a linear binary classifier that computes $z=w^\top x+b$ and outputs `1` when $z\ge0$, otherwise `0`. The decision boundary is the hyperplane $w^\top x+b=0$.
 
 **Perceptron learning rule**
 
@@ -301,7 +301,7 @@ where `θ` denotes parameters, `J` the objective, and `η>0` the learning rate.
 
 **Worked example:** Minimize $J(w)=(w-3)^2$ from `w=0`, with $\eta=0.25$. Since $J'(w)=2(w-3)$:
 
-| Step | Current `w` | Gradient | Updated `w` | $J(w_{\rm updated})$ |
+| Step | Current `w` | Gradient | Updated `w` | $J(w_{\mathrm{updated}})$ |
 |---:|---:|---:|---:|---:|
 | 1 | `0` | `−6` | `1.5` | `2.25` |
 | 2 | `1.5` | `−3` | `2.25` | `0.5625` |
@@ -414,9 +414,9 @@ A useful end-to-end example is a review classifier: clean HTML, tokenize with th
 
 LDA is a generative probabilistic model. Choose topic count `K` and priors `α` (document-topic mixture) and `β` (topic-word mixture).
 
-1. For each topic `k`, draw word probabilities $\phi_k\sim\operatorname{Dirichlet}(\beta)$.
-2. For each document `d`, draw topic proportions $\theta_d\sim\operatorname{Dirichlet}(\alpha)$.
-3. For each word position `n`, draw a topic $z_{dn}\sim\operatorname{Categorical}(\theta_d)$, then draw observed word $w_{dn}\sim\operatorname{Categorical}(\phi_{z_{dn}})$.
+1. For each topic `k`, draw word probabilities $\phi_k\sim\mathrm{Dirichlet}(\beta)$.
+2. For each document `d`, draw topic proportions $\theta_d\sim\mathrm{Dirichlet}(\alpha)$.
+3. For each word position `n`, draw a topic $z_{dn}\sim\mathrm{Categorical}(\theta_d)$, then draw observed word $w_{dn}\sim\mathrm{Categorical}(\phi_{z_{dn}})$.
 4. In a corpus, observed words are known and the topic assignments, mixtures, and word distributions are hidden; infer them approximately.
 
 ```text
@@ -488,7 +488,7 @@ Suppose vocabulary is `[data,mining,science]`: `data data mining` has count vect
 
 - **Cosine similarity** compares vector direction:
   $$
-  \operatorname{cos}(x,y)=\frac{x\cdot y}{\|x\|_2\|y\|_2}
+  \cos(x,y)=\frac{x\cdot y}{\|x\|_2\|y\|_2}
   =\frac{2}{\sqrt5\sqrt2}=\frac2{\sqrt{10}}\approx0.632.
   $$
   It accounts for counts or TF-IDF weights and is unchanged by multiplying a vector by a positive constant. It is undefined when either vector is zero.
