@@ -3,6 +3,8 @@
 Consolidated from the five available papers: [P6754](./P6754.pdf), [P708](./P708.pdf), [PA-1677](./PA-1677.pdf), [PD-4889](./PD-4889.pdf), and [PE2474](./PE2474.pdf). Topics are normalized so repeated questions appear once. Paper codes beside each topic indicate where it appears.
 
 Answer guides: [P6754](./P6754_ans.md) · [P708](./P708_ans.md) · [PA-1677](./PA-1677_ans.md) · [PD-4889](./PD-4889_ans.md) · [PE2474](./PE2474_ans.md)
+https://chatgpt.com/share/6b13a806-1acc-83e8-88d5-058dafac124d
+https://chatgpt.com/share/6b13a814-1ec8-83e8-a0d6-5c9ed9ae333d
 
 ## 1. Clustering and nearest-neighbor methods
 
