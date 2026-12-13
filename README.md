@@ -47,3 +47,7 @@ to change the resolution or `--output-dir` to choose another folder:
 ```sh
 python scripts/pdf_to_images.py input.pdf --dpi 300 --output-dir rendered-pages
 ```
+
+Claude convo
+https://claude.ai/share/53e1f942-5393-4263-999a-cbe3bf0af7ae
+https://claude.ai/share/f06b5c5b-e3a3-4d6a-8d95-243580074365
